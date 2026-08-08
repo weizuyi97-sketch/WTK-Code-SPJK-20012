@@ -1,0 +1,106 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ¦ÌVision V5.21.1.0
+Copyright (C) 2016 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: 666 1329958919@qq.com, 666, LIC=GMZI6-DNDCK-WFYI7-E5RKI-CRL7H-Q8X8V
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.21a
+Toolchain Path:  C:\Keil_v5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 3 (build 300)
+Assembler:       Armasm.exe V5.06 update 3 (build 300)
+Linker/Locator:  ArmLink.exe V5.06 update 3 (build 300)
+Library Manager: ArmAr.exe V5.06 update 3 (build 300)
+Hex Converter:   FromElf.exe V5.06 update 3 (build 300)
+CPU DLL:         SARMCM3.DLL V5.21a
+Dialog DLL:      DCM.DLL V1.13.8.0
+Target DLL:      Segger\JL2CM3.dll V2.99.23.0
+Dialog DLL:      TCM.DLL V1.14.14.0
+ 
+<h2>Project:</h2>
+G:\stm32_workspace\WTK-Code-WYCGQ-V1.0.1-25-25099 20260101\USER\WYCGQ.uvprojx
+Project File Date:  01/10/2026
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 3 (build 300)', folder: 'C:\Keil_v5\ARM\ARMCC\Bin'
+Build target 'Target 1'
+compiling system_stm32f10x.c...
+compiling key.c...
+compiling ads1247.c...
+..\HARDWARE\ADS1247\ads1247.c(209): warning:  #550-D: variable "reg_value" was set but never used
+      uint8_t reg_value = 0;
+..\HARDWARE\ADS1247\ads1247.c: 1 warning, 0 errors
+compiling param_storage.c...
+..\HARDWARE\PARAM\param_storage.c(141): warning:  #177-D: variable "p_src" was declared but never referenced
+      uint16_t *p_src;
+..\HARDWARE\PARAM\param_storage.c(142): warning:  #177-D: variable "p_dst" was declared but never referenced
+      uint16_t *p_dst;
+..\HARDWARE\PARAM\param_storage.c: 2 warnings, 0 errors
+compiling led.c...
+compiling spi.c...
+compiling stm32f10x_it.c...
+compiling main.c...
+main.c(229): warning:  #550-D: variable "a" was set but never used
+  					float a,b;
+main.c(230): warning:  #177-D: variable "start" was declared but never referenced
+  					int start;
+main.c(143): warning:  #550-D: variable "voltage" was set but never used
+  		float voltage;
+main.c: 3 warnings, 0 errors
+compiling stmflash.c...
+compiling rs485.c...
+compiling flash.c...
+compiling modbus_rtu.c...
+..\HARDWARE\MODBUS\modbus_rtu.c(135): warning:  #186-D: pointless comparison of unsigned integer with zero
+          if (addr >= 0 && addr < MODBUS_HOLDING_REG_COUNT) {
+..\HARDWARE\MODBUS\modbus_rtu.c(105): warning:  #177-D: variable "adc_data" was declared but never referenced
+      int32_t adc_data;
+..\HARDWARE\MODBUS\modbus_rtu.c(191): warning:  #186-D: pointless comparison of unsigned integer with zero
+          if( addr >= 0 && addr < MODBUS_INPUT_REG_COUNT ){
+..\HARDWARE\MODBUS\modbus_rtu.c(162): warning:  #177-D: variable "adc_data" was declared but never referenced
+      int32_t adc_data;
+..\HARDWARE\MODBUS\modbus_rtu.c(226): warning:  #186-D: pointless comparison of unsigned integer with zero
+      if (reg_addr >= 0 && reg_addr < MODBUS_HOLDING_REG_COUNT) {
+..\HARDWARE\MODBUS\modbus_rtu.c(284): warning:  #186-D: pointless comparison of unsigned integer with zero
+          if (reg_addr >= 0 && reg_addr < MODBUS_HOLDING_REG_COUNT) {
+..\HARDWARE\MODBUS\modbus_rtu.c: 6 warnings, 0 errors
+assembling startup_stm32f10x_hd.s...
+compiling iwdg.c...
+compiling delay.c...
+..\SYSTEM\delay\delay.c(47): warning:  #550-D: variable "fac_ms" was set but never used
+  static u16 fac_ms=0;							//mså»?æ—?å€?ä¹?æ•?,åœ?ucosä¸?,ä»?è¡?æ¯?ä¸?èŠ?æ‹?çš?msæ•?
+..\SYSTEM\delay\delay.c: 1 warning, 0 errors
+compiling core_cm3.c...
+compiling usart.c...
+compiling misc.c...
+compiling stm32f10x_gpio.c...
+compiling stm32f10x_usart.c...
+compiling stm32f10x_spi.c...
+compiling stm32f10x_rcc.c...
+compiling sys.c...
+compiling stm32f10x_exti.c...
+compiling stm32f10x_dma.c...
+compiling stm32f10x_iwdg.c...
+compiling stm32f10x_flash.c...
+compiling stm32f10x_tim.c...
+compiling lcd.c...
+linking...
+Program Size: Code=12472 RO-data=384 RW-data=88 ZI-data=10792  
+FromELF: creating hex file...
+After Build - User command #1: fromelf --bin -o  .\..\Output\BinCode-25-25099.bin .\..\OBJ\BinCode.axf
+".\..\OBJ\BinCode.axf": Error: Q0122E: Could not open file '.\..\OBJ\BinCode.axf': No such file or directory
+Finished: 0 information, 0 warning and 1 error messages.
+"..\OBJ\Code_DistantSentor.axf" - 0 Error(s), 13 Warning(s).
+
+<h2>Collection of Component include folders:</h2>
+  G:\stm32_workspace\WTK-Code-WYCGQ-V1.0.1-25-25099 20260101\USER\RTE
+  C:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include
+
+<h2>Collection of Component Files used:</h2>
+Build Time Elapsed:  00:00:02
+</pre>
+</body>
+</html>
