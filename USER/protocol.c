@@ -170,10 +170,10 @@ void Protocol_ProcessJson(const uint8_t *json_data)
         append_pwm(&response);
     } else if (strstr(json, "\"set_pwm_value\"") ||
                strstr(json, "\"set_pwm_save_value\"")) {
-        if (json_get_u16(json, "value1", &value)) sys_data.value1 = value > 1000U ? 1000U : value;
-        if (json_get_u16(json, "value2", &value)) sys_data.value2 = value > 1000U ? 1000U : value;
-        if (json_get_u16(json, "value3", &value)) sys_data.value3 = value > 1000U ? 1000U : value;
-        if (json_get_u16(json, "value4", &value)) sys_data.value4 = value > 1000U ? 1000U : value;
+        if (json_get_u16(json, "value1", &value)) { sys_data.value1 = value > 1000U ? 1000U : value; sys_data.en1 = (sys_data.value1 >= 100U) ? 1U : 0U; }
+        if (json_get_u16(json, "value2", &value)) { sys_data.value2 = value > 1000U ? 1000U : value; sys_data.en2 = (sys_data.value2 >= 100U) ? 1U : 0U; }
+        if (json_get_u16(json, "value3", &value)) { sys_data.value3 = value > 1000U ? 1000U : value; sys_data.en3 = (sys_data.value3 >= 100U) ? 1U : 0U; }
+        if (json_get_u16(json, "value4", &value)) { sys_data.value4 = value > 1000U ? 1000U : value; sys_data.en4 = (sys_data.value4 >= 100U) ? 1U : 0U; }
         if (json_get_u16(json, "en1", &value)) sys_data.en1 = value ? 1U : 0U;
         if (json_get_u16(json, "en2", &value)) sys_data.en2 = value ? 1U : 0U;
         if (json_get_u16(json, "en3", &value)) sys_data.en3 = value ? 1U : 0U;
